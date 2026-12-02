@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier — CONNECTED</title>
+    <link href="../css/stylespanier.css" rel="stylesheet">
+    <link href="../css/categorie1.css" rel="stylesheet">
+    <link href="../css/app.css" rel="stylesheet">
+    <script defer src="../js/components.js"></script>
+    <script defer src="../js/wishlist.js"></script>
+    <script defer src="../js/cart-utils.js"></script>
+    <script defer src="../js/panier.js"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon-black.png">
+</head>
+<body>
+
+    <header></header>
+
+    <main class="cart-container">
+        <h1>Panier</h1>
+
+        <div class="cart-table-wrapper">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Produit</th>
+                        <th>Prix</th>
+                        <th>Quantité</th>
+                        <th>Total</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items"></tbody>
+            </table>
+        </div>
+
+        <p id="empty-cart" hidden>Votre panier est vide.</p>
+        <div class="summary-container">
+            <div class="summary-details">
+                <div><span>Sous-total</span><span id="subtotal">0 MAD</span></div>
+            </div>
+            <button type="button" id="clear-cart" class="clear-cart-btn">Vider le panier</button>
+            <button type="button" class="checkout-btn" disabled>Paiement indisponible</button>
+        </div>
+    </main>
+    <footer></footer>
+</body>
+</html>

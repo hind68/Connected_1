@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+*{
+    font-family: 'Lato'; 
+}
+@import url('https://fonts.googleapis.com/css2?family=Danfo&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+body {
+   
+    margin: 0;
+    padding: 0;
+    background-color: #dcdcdc;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+
+
+
+
+
+
+
+.banner video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.bannertext {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 10px;
+    padding-bottom: 30px;
+    margin: 15px;
+    background-color: #fbfafa;
+    border-radius: 10px;
+   
+}
+
+.savoirplus a {
+    background-color: #5b1f27;
+    padding: 10px;
+    border-radius: 20px;
+    color: aliceblue;
+}
+
+.bannertext a {
+    text-decoration: none
+}
+
+.bannertext a:hover {
+    background-color: #c7b39e;
+    color: black;
+}
+
+.bestsellers h2 {
+    text-align: center;
+}
+
+.bestsellers, .categories {
+    padding: 20px;
+    
+}
+
+.bestsellers{
+    position: relative;
+}
+
+.produits {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+.produit {
+    
+    background-color: #dcdcdc ;
+    border-radius: 30px;
+    width: 600px;
+    height: auto;
+    text-align: center;
+    position: relative;
+    
+}
+
+.produit3 {
+    position: relative;
+    margin-left: 85px;
+    margin-right: 85px;
+    margin-top: 20px;
+   
+}
+
+
+.produit img {
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 30px; 
+}
+
+ .produit3 img {
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 20px; 
+}
+
+.btn-savoir-plus { 
+    font-size: 20px;
+    display: inline-block; 
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    margin-left: -80px;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none; 
+    border-radius: 10px; 
+}
+
+.btn1{
+    background-color: #010101;
+    color: #c7b39e;
+    margin-left: -16%;
+}
+.btn2{
+    background-color: transparent;
+    border: 1px solid #c7b39e;
+    color: #c7b39e;
+    bottom: 30px;
+}
+.btn3{
+    background-color: #000000;
+    color: #c7b39e;
+    margin-left: -35%;
+    bottom: 170px;
+    font-size: 25px;
+}
+
+.btn{
+    background-color: black;
+    color: #c4a8b4;
+    bottom: -150px;
+   
+}
+
+.unecat a:hover{
+    background-color: #c4a8b4;
+    color: black;
+}
+
+.btn-savoir-plus:hover {
+    background-color: #c7b39e; 
+    color: black;
+    font-weight: bold;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.catimg{
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+}
+
+.catg h2 {
+    text-align: center;
+}
+
+.unecat{
+    background-color: #f1f1f1;  
+    border-radius: 30px; 
+    padding: 50px; 
+    width: 300px; 
+    height: auto;
+    text-align: center;
+    position: relative;
+} 
+
+#categories {
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    background-color: black;
+    color: white;
+    border: transparent;
+    font-size: 15px;
+}
+
+.lastsection {
+    height: 200px;
+}
+
+footer {
+    bottom: 0;
+    text-align: center;
+    padding: 10px;
+    background-color: #767676;
+}
+
+footer h2 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+footer p a {
+    font-size: 19px;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    text-decoration: none;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+
+footer p a:hover {
+    color: #dcdcdc;
+}
+
+
+@media (max-width: 900px) {
+
+
+
+    .produits, .categories { flex-direction: column; align-items: center; }
+    .produit { width: min(100%, 600px); }
+    .unecat { width: calc(100% - 20px); box-sizing: border-box; }
+    .produit3 { margin-left: 20px; margin-right: 20px; }
+    footer p a { display: inline-block; padding: 6px 10px; }
+}

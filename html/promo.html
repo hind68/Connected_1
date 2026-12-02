@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <title>Promotions — CONNECTED</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="../css/promo.css">
+  <script defer src="../js/components.js"></script>
+  <script defer src="../js/cart-utils.js"></script>
+  <script defer src="../js/ajouterArticle.js"></script>
+  <script defer src="../js/wishlist.js"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon-black.png">
+</head>
+
+<body class="promotion-page">
+
+  <header></header>
+
+
+  <main>
+    <section class="category">
+      <h2>SMARTPHONES</h2>
+      <div class="phones promotion-grid">
+        <div class="phone">
+          <img src="../Image/Promo/S24 ultra.jpg" alt="S24 ultra">
+          <h3>S24 Ultra</h3>
+          <p class="description">512 Go · 12 Go de RAM</p>
+          <div class="price-container product-offer">
+            <del class="old-price">18 990 MAD</del>
+            <strong class="new-price">18 000 MAD</strong>
+          </div>
+          <button id="phone1" class="buy-button" onclick="ajouterarticle('S24 Ultra', 18000.00, '../Image/Promo/S24 ultra.jpg?offer=promotion')">Ajouter au panier</button>
+        </div>
+        <div class="phone">
+          <img src="../Image/Promo/iphone 16 pro max.jpg" alt="iphone 16 pro max">
+          <h3>iPhone 16 Pro Max</h3>
+          <p class="description">512 Go · 12 Go de RAM</p>
+          <div class="price-container product-offer">
+            <del class="old-price">19 990 MAD</del>
+            <strong class="new-price">19 000 MAD</strong>
+          </div>
+          <button id="phone2" class="buy-button"  onclick="ajouterarticle('iPhone 16 Pro Max', 19000.00, '../Image/Promo/iphone 16 pro max.jpg?offer=promotion')">Ajouter au panier</button>
+        </div>
+        <div class="phone">
+          <img src="../Image/Promo/huawei_mate_xt.jpg" alt="Huawei Mate XT">
+          <h3>Huawei Mate XT</h3>
+          <p class="description">512 Go · 12 Go de RAM</p>
+          <div class="price-container product-offer">
+            <del class="old-price">25 000 MAD</del>
+            <strong class="new-price">24 799 MAD</strong>
+          </div>
+          <button id="phone3" class="buy-button"   onclick="ajouterarticle('Huawei Mate XT', 24799.00, '../Image/Promo/huawei_mate_xt.jpg?offer=promotion')">Ajouter au panier</button>
+        </div>
+        <div class="phone">
+          <img src="../Image/Promo/Xiaomi Poco M6 Pro.jpg" alt="xiaomi poco M6 pro">
+          <h3>Xiaomi Poco M6 Pro</h3>
+          <p class="description">512 Go · 12 Go de RAM</p>
+          <div class="price-container product-offer">
+            <del class="old-price">17 499 MAD</del>
+            <strong class="new-price">17 155 MAD</strong>
+          </div>
+          <button id="phone4" class="buy-button"   onclick="ajouterarticle('Xiaomi Poco M6 Pro', 17155.00, '../Image/Promo/Xiaomi Poco M6 Pro.jpg?offer=promotion')">Ajouter au panier</button>
+        </div>
+      </div>
+    </section>
+    <section class="category">
+      <h2>LAPTOPS</h2>
+      <div class="laptops promotion-grid">
+        <div class="laptop">
+          <img src="../Image/Promo/laptop hp 4.jpg" alt="Hp 4">
+          <h3>Laptop HP Victus Gaming Laptop 15</h3>
+          <p class="description">i7 16Go RAM, 512Go SSD</p>
+          <div class="price-container product-offer">
+            <del class="old-price">16 999 MAD</del>
+            <strong class="new-price">13 000 MAD</strong>
+          </div>
+          <button id="laptop1" class="buy-button"   onclick="ajouterarticle('Laptop HP Victus Gaming Laptop 15', 13000.00, '../Image/Promo/laptop hp 4.jpg?offer=promotion')">Ajouter au panier</button>
+        </div>
+        <div class="laptop">
+          <img src="../Image/Promo/dell 4.png" alt="dell4">
+          <h3>Dell XPS 13 Intel Core Ultra 5</h3>
+          <p class="description">SSD 512 Go · 12 Go de RAM</p>
+          <div class="price-container product-offer">
+            <p class="new-price regular-price">7 499 MAD</p>
+          </div>
+          <button id="laptop2" class="buy-button"  onclick="ajouterarticle('Dell XPS 13 Intel Core Ultra 5', 7499.00, '../Image/Promo/dell 4.png')">Ajouter au panier</button>
+        </div>
+        <div class="laptop">
+          <img src="../Image/Promo/lenovo 1.1.jpg" alt="lenovo">
+          <h3>Lenovo ThinkPad X1 Carbon Gen 12 Black</h3>
+          <p class="description">Intel Core i7 512 GB | 16GB RAM</p>
+          <div class="price-container product-offer">
+            <del class="old-price">29 990 MAD</del>
+            <strong class="new-price">27 799 MAD</strong>
+          </div>
+          <button id="laptop3" class="buy-button"   onclick="ajouterarticle('Lenovo ThinkPad X1 Carbon Gen 12 Black', 27799.00, '../Image/Promo/lenovo 1.1.jpg?offer=promotion')">Ajouter au panier</button>
+        </div>
+        <div class="laptop">
+          <img src="../Image/Promo/dell 3.png" alt="Dell3">
+          <h3>DELL Latitude 5550 Intel Core Ultra 5</h3>
+          <p class="description">SSD 512 Go · 12 Go de RAM</p>
+          <div class="price-container product-offer">
+            <del class="old-price">14 899 MAD</del>
+            <strong class="new-price">12 755 MAD</strong>
+          </div>
+          <button id="laptop4" class="buy-button"  onclick="ajouterarticle('DELL Latitude 5550 Intel Core Ultra 5', 12755.00, '../Image/Promo/dell 3.png?offer=promotion')">Ajouter au panier</button>
+        </div>
+      </div>
+    </section>
+    <section class="category">
+      <h2>SMARTWATCHES</h2>
+      <div class="smartwatches promotion-grid">
+        <div class="smartwatch">
+          <img src="../Image/Promo/watch 5.png" alt="samsung watch5">
+          <h3>Smartwatch Samsung Galaxy Watch 6</h3>
+          <p class="description">Appels Bluetooth | GPS intégré</p>
+          <div class="price-container product-offer">
+            <del class="old-price">2 599 MAD</del>
+            <strong class="new-price">1 599 MAD</strong>
+          </div>
+          <button id="watch1" class="buy-button"  onclick="ajouterarticle('Smartwatch Samsung Galaxy Watch 6', 1599.00, '../Image/Promo/watch 5.png?offer=promotion')">Ajouter au panier</button>
+        </div>
+        <div class="smartwatch">
+          <img src="../Image/Promo/watch 8.png" alt="Samsung watch">
+          <h3>Samsung Galaxy Watch 7 EU Green</h3>
+          <p class="description">Oxyde d'aluminium | GPS intégré</p>
+          <div class="price-container product-offer">
+            <del class="old-price">2 799 MAD</del>
+            <strong class="new-price">1 799 MAD</strong>
+          </div>
+          <button id="watch2" class="buy-button"  onclick="ajouterarticle('Samsung Galaxy Watch 7 EU Green', 1799.00, '../Image/Promo/watch 8.png?offer=promotion')">Ajouter au panier</button>
+        </div>
+        <div class="smartwatch">
+          <img src="../Image/Promo/watch 9.png" alt="autre">
+          <h3>Google Pixel Watch 3 Vert Sauge</h3>
+          <p class="description">Lithium-ion | GPS via smartphone</p>
+          <div class="price-container product-offer">
+            <del class="old-price">4 999 MAD</del>
+            <strong class="new-price">3 799 MAD</strong>
+          </div>
+          <button id="watch3" class="buy-button"   onclick="ajouterarticle('Google Pixel Watch 3 Vert Sauge', 3799.00, '../Image/Promo/watch 9.png?offer=promotion')">Ajouter au panier</button>
+        </div>
+        <div class="smartwatch">
+          <img src="../Image/Promo/watch 12.png" alt="cmf">
+          <h3>CMF by Nothing Watch Pro 2</h3>
+          <p class="description">Lithium-ion | GPS intégré</p>
+          <div class="price-container product-offer">
+            <del class="old-price">1 199 MAD</del>
+            <strong class="new-price">955 MAD</strong>
+          </div>
+          <button id="watch4" class="buy-button"  onclick="ajouterarticle('CMF by Nothing Watch Pro 2', 955.00, '../Image/Promo/watch 12.png?offer=promotion')">Ajouter au panier</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer></footer>
+</body>
+</html>

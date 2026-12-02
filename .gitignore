@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+php/config.local.php
+*.pem
+*.key
+*.pfx
+*.p12
+*.sql
+!/database/schema.sql
+*.bundle
+*.zip
+*.rar
+*.bak
+*.tmp
+.vscode/
+.idea/
+Database/bdd imgs/
+/Image/
+/videos/
+/MEDIA_REVIEW.md
+/RAPPORT_AUDIT_CONNECTED.md
+/RAPPORT_AMELIORATIONS_CONNECTED.md
+tests/.sessions/
+*.log
+.DS_Store
+Thumbs.db

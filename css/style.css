@@ -1,0 +1,137 @@
+/* Import des polices depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap');
+
+/* Styles généraux */
+* {
+    margin: 0; /* Retire les marges par défaut */
+    padding: 0; /* Retire les espacements par défaut */
+    box-sizing: border-box; /* Inclut la bordure et le padding dans la largeur et la hauteur */
+    font-family: 'Poppins', sans-serif; /* on utilise la police Poppins */
+}
+
+/* Styles du corps de la page */
+body {
+    display: flex; /* Utilise le flexbox pour disposer les éléments */
+    justify-content: center; /* Centre les éléments horizontalement */
+    align-items: center; /* Centre les éléments verticalement */
+    min-height: 100vh; /* Rend le corps de la page aussi haut que la fenêtre du navigateur */
+    background: #dfdfdf; /* Couleur de fond gris clair */
+}
+
+.form-message {
+    margin: 0 0 1rem;
+    padding: .75rem 1rem;
+    border-radius: .5rem;
+}
+
+.form-error {
+    color: #8a1c1c;
+    background: #ffe2e2;
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: .35rem;
+}
+
+.account-box {
+    color: #222;
+}
+
+/* Conteneur du formulaire de connexion */
+.login-box {
+    display: flex; /* Utilise flexbox pour le contenu à l'intérieur */
+    flex-direction: column; /* Aligne les éléments verticalement */
+    width: 440px; /* Largeur du conteneur */
+    height: 480px; /* Hauteur du conteneur */
+    padding: 30px; /* Espacement intérieur du conteneur */
+}
+
+/* En-tête du formulaire */
+.login-header {
+    text-align: center; /* Centre le texte de l'en-tête */
+    margin: 20px 0 40px 0; /* Marges autour de l'en-tête */
+}
+
+/* Styles du titre */
+.login-header header {
+    color: #333; /* Couleur du texte */
+    font-size: 30px; /* Taille de la police */
+    font-weight: 600; /* Épaisseur de la police */
+}
+
+/* Styles des champs de saisie */
+.input-box .input-field {
+    width: 100%; /* Prend 100% de la largeur */
+    height: 60px; /* Hauteur des champs */
+    font-size: 17px; /* Taille de la police */
+    padding: 0 25px; /* Espacement intérieur des champs */
+    margin-bottom: 15px; /* Espacement en bas du champ */
+    border-radius: 30px; /* Coins arrondis */
+    border: none; /* Pas de bordure */
+    box-shadow: 0px 5px 10px 1px rgba(0,0,0, 0.05); /* Ombre légère */
+    outline: none; /* Supprime le contour par défaut lors de l'activation */
+    transition: 0.3s; /* Transition douce pour les effets */
+}
+
+/* Style pour le texte des espaces réservés */
+::placeholder {
+    font-weight: 500; /* Épaisseur du texte */
+    color: #222; /* Couleur du texte */
+}
+
+/* Effet de focus sur le champ */
+.input-field:focus {
+    width: 105%; /* Largement le champ lorsqu'il est actif */
+}
+
+/* Styles du lien "Mot de passe oublié" */
+.forgot {
+    display: flex; /* Aligne les éléments avec flexbox */
+    justify-content: space-between; /* Espace entre les éléments */
+    margin-bottom: 40px; /* Espacement en bas */
+}
+
+/* Style général des sections avec texte */
+section {
+    display: flex; /* Utilisation de flexbox */
+    align-items: center; /* Centre verticalement */
+    font-size: 14px; /* Taille de la police */
+    color: #555; /* Couleur du texte */
+}
+
+/* Styles du bouton de soumission */
+.submit-btn {
+    width: 100%; /* Prend 100% de la largeur */
+    height: 60px; /* Hauteur du bouton */
+    background: #222; /* Couleur de fond sombre */
+    border: none; /* Pas de bordure */
+    border-radius: 30px; /* Coins arrondis */
+    cursor: pointer; /* Curseur pour indiquer cliquable */
+    transition: 0.3s; /* Animation douce */
+    color: white;
+}
+
+/* Effet au survol du bouton */
+.submit-btn:hover {
+    background: #ffffff; /* Change la couleur de fond au survol */
+    transform: scale(1.05, 1); /* Agrandit légèrement le bouton */
+    color: rgb(0, 0, 0);
+}
+
+/* Styles pour le lien d'inscription */
+.sign-up-link {
+    text-align: center; /* Centre le texte */
+    font-size: 15px; /* Taille de la police */
+    margin-top: 20px; /* Espacement en haut */
+}
+
+.sign-up-link a {
+    color: #000; /* Couleur du lien */
+    font-weight: 600; /* Épaisseur du texte du lien */
+}
+
+/* Effet au survol du lien */
+.sign-up-link a:hover {
+    text-decoration: underline; /* Souligne le lien survolé */
+}
